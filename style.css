@@ -1,0 +1,21 @@
+.me{
+display: flex;
+gap: 50px;
+
+}
+.me2{
+    display: flex;
+    gap: 15px;
+}
+.p1{
+    display: grid;
+ grid-template-columns: 1fr 3fr;
+}
+.p2{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.p3{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
